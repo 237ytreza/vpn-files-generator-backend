@@ -1,0 +1,121 @@
+{
+  "_meta": {
+    "version": 1,
+    "source_file": "test21.dark",
+    "scheme": "darktunnel",
+    "line_width": null,
+    "trailing_nl": "",
+    "outer_url_safe": false,
+    "outer_strip_pad": true,
+    "inner_strip_pad": false,
+    "json_style": {
+      "ensure_ascii": false,
+      "separators": [
+        ",",
+        ":"
+      ],
+      "indent": null
+    },
+    "outer_msgpack_opts": {
+      "raw": false,
+      "timestamp": 0,
+      "use_bin_type": true,
+      "use_single_float": false,
+      "datetime": false
+    },
+    "inner_msgpack_opts": {
+      "raw": false,
+      "timestamp": 0,
+      "use_bin_type": true,
+      "use_single_float": false,
+      "datetime": false
+    },
+    "outer_int64_positions": [],
+    "inner_int64_positions": []
+  },
+  "_data": {
+    "type": "SSH",
+    "name": "test1",
+    "sshTunnelConfig": {
+      "injectConfig": {
+        "enabled": true
+      }
+    },
+    "encryptedLockedConfig": {
+      "LockedAppConfig": {
+        "VersionCode": 32,
+        "VersionName": {
+          "__bytes_utf8__": "1.0.26"
+        },
+        "Message": {
+          "__bytes_utf8__": "<b><font color=\"#00E5FF\">✨ contacte moi au +237 644882018 pour avoir la version qui ne vas JAMAIS EXPIRER✨</font></b><br>\n<br>\n<div align=\"center\">\n  <b><font color=\"#F44336\">✨ REJOIGNEZ-NOUS EN UN CLIC ✨</font></b><br>\n  <br>\n  REJOINT LA COMMUNAUTÉ . EN CLIQUANT ICI 👍👍\n  <a href=\"https://chat.whatsapp.com/IekPbKp266v5ydkziycOQD\">👉https://chat.whatsapp.com/IekPbKp266v5ydkziycOQD 👈</a><br>\n  <br>\n  GROUPES DE LA COMMUNAUTÉ : \n  \n  PROLONGATION GRATUITE FICHIERS VPN: \n  <a href=\"https://chat.whatsapp.com/IekPbKp266v5ydkziycOQD\">https://chat.whatsapp.com/IekPbKp266v5ydkziycOQD</a><br>\n  <br>\n  <a href=\"https://chat.whatsapp.com/IekPbKp266v5ydkziycOQD\">🔓 DÉBLOCAGE MODEMS & BOX</a><br>\n  <br>\n  <i><font color=\"#9E9E9E\">Pour le Premium et la Formation, contactez l'Admin en privé (IB)</font></i>\n</div>\n\n\n<div align=\"center\">\n  <b><font color=\"#00E5FF\" size=\"5\">🚀 BIENVENUE DANS VOTRE HUB RÉSEAU 🚀</font></b><br>\n  <i><font color=\"#FFEB3B\">\"La connexion qui ne dort jamais !\"</font></i>\n</div>\n<br>\n<b><font color=\"#4CAF50\">🎁 CADEAU DU JOUR : PROLONGATION</font></b><br>\nCe fichier vous offre quelques jours de bonus. C'est notre façon de vous dire merci ! Profitez-en pour surfer, streamer et rester connecté sans interruption.<br>\n<br>\n<b><font color=\"#FF9800\">💎 NOS SERVICES EXCLUSIFS (PREMIUM) :</font></b><br>\n--------------------------------------------------<br>\n♾️ <b>L'INFINI TOTAL :</b><br>\nMarre de voir votre fichier s'éteindre ? Passez à la vitesse supérieure avec nos accès <b>SANS DATE D'EXPIRATION</b>. Installez une fois, et oubliez le calendrier !<br>\n<br>\n🔓 <b>LA LIBERTÉ SECRÈTE :</b><br>\nAccédez à la \"Boîte Noire\" de votre connexion. Nous levons tous les verrous pour vous donner un contrôle total sur vos réglages. Plus rien n'est caché, tout est à vous !<br>\n<br>\n📟 <b>MAGIE POUR MODEMS & BOX :</b><br>\nNe soyez plus l'esclave d'un seul opérateur. Nous libérons vos appareils pour qu'ils acceptent <b>TOUTES LES PUCES</b> du pays. Changez de réseau comme de chemise !<br>\nGROUPE WHATTSAPP: \n  <a href=\"https://chat.whatsapp.com/IekPbKp266v5ydkziycOQD\">https://chat.whatsapp.com/HdsvSDiZIPzCFGxNy63aC0</a><br>\n  <br><br>\n<br>\n🎓 <b>DEVENEZ UN PRO :</b><br>\nRejoignez notre académie et apprenez à créer vos propres accès. Ne dépendez plus de personne et maîtrisez l'art de la connexion parfaite.<br>\n--------------------------------------------------<br>\n"
+        },
+        "ConnectedMessage": {
+          "__bytes_utf8__": "HACKER PRO whatsapp +237 688442018"
+        },
+        "Password": {
+          "__bytes_hex__": "62373636343435626562386633366535343633363464653962623035646235633564393461383039343161633530653332336564336366303436396532613733e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "ExpiredAtTimestamp": 0,
+        "HardwareIdList": [],
+        "TunnelType": "SSH",
+        "IsSshLocked": true
+      },
+      "EncryptedLockedConfig": {
+        "InjectConfig": {
+          "IsEncrypted": true,
+          "EncryptedMode": {
+            "__bytes_utf8__": "DIRECT"
+          },
+          "EncryptedProxyHost": {
+            "__bytes_utf8__": "localhost"
+          },
+          "EncryptedProxyPort": {
+            "__bytes_utf8__": "8080"
+          },
+          "EncryptedServerNameIndication": {
+            "__bytes_utf8__": ""
+          },
+          "EncryptedPayload": {
+            "__bytes_utf8__": "CONNECT www.mtnplay.com HTTP/1.1[crlf]Host:www.mtnplay.com[crlf][crlf]CONNECT http://www.mtnplay.com"
+          },
+          "EncryptedDnsttDnsHost": {
+            "__bytes_utf8__": "1.1.1.1"
+          },
+          "EncryptedDnsttDnsPort": {
+            "__bytes_utf8__": "53"
+          },
+          "EncryptedDnsttServerName": {
+            "__bytes_utf8__": ""
+          },
+          "EncryptedDnsttPubkey": {
+            "__bytes_utf8__": ""
+          }
+        },
+        "SshConfig": {
+          "IsEncrypted": true,
+          "IsLocked": true,
+          "EncryptedHost": {
+            "__bytes_utf8__": "38.107.232.36"
+          },
+          "EncryptedPort": {
+            "__bytes_utf8__": "443"
+          },
+          "EncryptedUsername": {
+            "__bytes_utf8__": "u4317573925"
+          },
+          "EncryptedPassword": {
+            "__bytes_utf8__": "12341234"
+          }
+        },
+        "V2RayConfig": {
+          "IsEncrypted": true,
+          "IsInjectModeEnabled": false,
+          "EncryptedConfig": {
+            "__bytes_utf8__": ""
+          }
+        }
+      }
+    }
+  }
+}

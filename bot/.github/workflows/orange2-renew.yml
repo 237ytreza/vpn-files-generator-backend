@@ -1,0 +1,72 @@
+name: Orange 2 renouvellement
+
+on:
+  schedule:
+    - cron: "23 */8 * * *"   # toutes les 8 heures
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Créer au moins un compte par serveur même si le stock est suffisant"
+        type: boolean
+        default: false
+      dry_run:
+        description: "Essai à blanc (aucune création)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: orange2-renew
+  cancel-in-progress: false
+
+env:
+  ORANGE2_TARGET_STOCK: "10"
+  ORANGE2_MIN_HOURS: "24"
+
+jobs:
+  create:
+    name: Création slot ${{ matrix.slot }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    strategy:
+      fail-fast: false
+      matrix:
+        slot: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install -q cryptography==42.0.7 supabase==2.31.0 requests==2.32.3
+      - name: Créer un compte
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          SSH_DB_KEY: ${{ secrets.SSH_DB_KEY }}
+          ORANGE2_SLOT: ${{ matrix.slot }}
+          ORANGE2_FORCE: ${{ inputs.force && '1' || '0' }}
+          ORANGE2_DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+          PYTHONUNBUFFERED: "1"
+        run: python worker/orange2_danael.py
+
+  stock:
+    name: Bilan et alerte
+    needs: create
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install -q supabase==2.31.0 requests==2.32.3
+      - name: Vérifier le stock
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          ADMIN_IDS: ${{ secrets.ADMIN_IDS }}
+        run: python worker/orange2_stock_alert.py

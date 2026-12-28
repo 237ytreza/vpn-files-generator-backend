@@ -1,0 +1,38 @@
+name: Run scheduled VPN jobs
+
+on:
+  schedule:
+    # toutes les 5 minutes (GitHub peut glisser de quelques minutes)
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  scheduler:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Trigger Vercel scheduler
+        env:
+          VERCEL_APP_URL: ${{ secrets.VERCEL_APP_URL }}
+          CRON_SECRET: ${{ secrets.CRON_SECRET }}
+        run: |
+          set -e
+
+          test -n "$VERCEL_APP_URL"
+          test -n "$CRON_SECRET"
+
+          # Nettoie un éventuel https:// collé dans le secret
+          HOST="${VERCEL_APP_URL#https://}"
+          HOST="${HOST#http://}"
+          HOST="${HOST%/}"
+
+          # max-time < maxDuration Vercel (300) ; le code vise < 90s
+          curl --fail-with-body --silent --show-error \
+            --max-time 280 \
+            -X POST \
+            "https://${HOST}/internal/cron/scheduler" \
+            -H "Authorization: Bearer ${CRON_SECRET}"

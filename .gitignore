@@ -1,0 +1,14 @@
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.local
+dist/
+.output/
+.vercel/
+.DS_Store
+*.log
+*.db
+*.sqlite

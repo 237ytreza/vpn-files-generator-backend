@@ -1,0 +1,8 @@
+[build]
+builder = "NIXPACKS"
+buildCommand = "npm ci && npm run build"
+
+[deploy]
+# SPA : sert le dossier dist. Si SSR TanStack/Nitro, remplacer par
+# startCommand = "node .output/server/index.mjs"
+startCommand = "npx serve -s dist -l $PORT"

@@ -1,0 +1,123 @@
+{
+  "_meta": {
+    "version": 1,
+    "source_file": "template-orange.dark",
+    "scheme": "darktunnel",
+    "line_width": null,
+    "trailing_nl": "",
+    "outer_url_safe": false,
+    "outer_strip_pad": false,
+    "inner_strip_pad": false,
+    "json_style": {
+      "ensure_ascii": false,
+      "separators": [
+        ",",
+        ":"
+      ],
+      "indent": null
+    },
+    "outer_msgpack_opts": {
+      "raw": false,
+      "timestamp": 0,
+      "use_bin_type": true,
+      "use_single_float": false,
+      "datetime": false
+    },
+    "inner_msgpack_opts": {
+      "raw": false,
+      "timestamp": 0,
+      "use_bin_type": true,
+      "use_single_float": false,
+      "datetime": false
+    },
+    "outer_int64_positions": [
+      388
+    ],
+    "inner_int64_positions": []
+  },
+  "_data": {
+    "type": "VLESS",
+    "name": "ORANGE ILLIMITÉ rapide",
+    "vlessTunnelConfig": {
+      "v2rayConfig": {
+        "mux": true
+      }
+    },
+    "encryptedLockedConfig": {
+      "LockedAppConfig": {
+        "VersionCode": 32,
+        "VersionName": {
+          "__bytes_utf8__": "1.0.26"
+        },
+        "Message": {
+          "__bytes_utf8__": "POUR PLUS DE FICHIERS ORANGE ILLIMITÉ REJOINT MON BOT https://t.me/vpn_files_generator_bot"
+        },
+        "ConnectedMessage": {
+          "__bytes_utf8__": "POUR PLUS DE FICHIERS ORANGE ILLIMITÉ REJOINT MON BOT https://t.me/vpn_files_generator_bot"
+        },
+        "Password": {
+          "__bytes_hex__": "62373636343435626562386633366535343633363464653962623035646235633564393461383039343161633530653332336564336366303436396532613733e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "ExpiredAtTimestamp": 1791846000000,
+        "HardwareIdList": [],
+        "TunnelType": "VLESS",
+        "IsSshLocked": true
+      },
+      "EncryptedLockedConfig": {
+        "InjectConfig": {
+          "IsEncrypted": true,
+          "EncryptedMode": {
+            "__bytes_utf8__": "DIRECT"
+          },
+          "EncryptedProxyHost": {
+            "__bytes_utf8__": "localhost"
+          },
+          "EncryptedProxyPort": {
+            "__bytes_utf8__": "8080"
+          },
+          "EncryptedServerNameIndication": {
+            "__bytes_utf8__": ""
+          },
+          "EncryptedPayload": {
+            "__bytes_utf8__": "[method] [host_port] [protocol][crlf]Host: [host][crlf]Service: SSH[crlf]Mode: Bypass[crlf][crlf]"
+          },
+          "EncryptedDnsttDnsHost": {
+            "__bytes_utf8__": "1.1.1.1"
+          },
+          "EncryptedDnsttDnsPort": {
+            "__bytes_utf8__": "53"
+          },
+          "EncryptedDnsttServerName": {
+            "__bytes_utf8__": ""
+          },
+          "EncryptedDnsttPubkey": {
+            "__bytes_utf8__": ""
+          }
+        },
+        "SshConfig": {
+          "IsEncrypted": true,
+          "IsLocked": true,
+          "EncryptedHost": {
+            "__bytes_utf8__": ""
+          },
+          "EncryptedPort": {
+            "__bytes_utf8__": "80"
+          },
+          "EncryptedUsername": {
+            "__bytes_utf8__": ""
+          },
+          "EncryptedPassword": {
+            "__bytes_utf8__": ""
+          }
+        },
+        "V2RayConfig": {
+          "IsEncrypted": true,
+          "IsInjectModeEnabled": false,
+          "EncryptedConfig": {
+            "__bytes_utf8__": "{\"inbounds\":[{\"listen\":\"$SOCKS5_LISTEN_HOST\",\"port\":$SOCKS5_LISTEN_PORT,\"protocol\":\"socks\",\"settings\":{\"auth\":\"noauth\",\"udp\":true,\"userLevel\":8}},{\"listen\":\"$HTTP_LISTEN_HOST\",\"port\":$HTTP_LISTEN_PORT,\"protocol\":\"http\",\"settings\":{\"userLevel\":8}}],\"log\":{\"loglevel\":\"none\"},\"outbounds\":[{\"mux\":{\"concurrency\":8,\"enabled\":$MUX_ENABLED},\"protocol\":\"vless\",\"settings\":{\"vnext\":[{\"address\":\"192.179.18.100\",\"port\":443,\"users\":[{\"encryption\":\"none\",\"id\":\"aaaa1111-bbbb-4ccc-8ddd-eeeeffff0000\",\"flow\":\"\",\"level\":8,\"security\":\"chacha20-poly1305\"}]}]},\"streamSettings\":{\"network\":\"ws\",\"security\":\"tls\",\"tlsSettings\":{\"allowInsecure\":true,\"serverName\":\"crashlyticsreports-pa.googleapis.com\"},\"wsSettings\":{\"headers\":{\"Host\":\"ahmed-vip1-558461659198.us-central1.run.app\"},\"path\":\"\\/Telegram\\/@AM2_D3\\/@AHMAD3214\"}}}],\"policy\":{\"levels\":{\"8\":{\"connIdle\":300,\"downlinkOnly\":1,\"handshake\":4,\"uplinkOnly\":1}},\"system\":{\"statsOutboundUplink\":false,\"statsOutboundDownlink\":false}},\"stats\":{}}"
+          }
+        }
+      }
+    }
+  }
+}

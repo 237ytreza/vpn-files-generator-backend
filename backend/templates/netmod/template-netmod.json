@@ -1,0 +1,10 @@
+#NM-META
+scheme=
+line_width=76
+trailing_nl=
+line_sep=LF
+base64_padding=false
+base64_urlsafe=false
+key_index=0
+#NM-END
+{"Payload":{"Value":"CONNECT www.mtnplay.com HTTP\/1.1[crlf]Host:www.mtnplay.com[crlf][crlf]CONNECT http:\/\/www.mtnplay.com","Locked":true},"SNI":{"Value":"","Locked":false},"RR":{"Mode":1,"Manual":"","Locked":false,"placement":"pre_request"},"Proxy":[],"SSH":[{"Host":"38.107.232.36","Locked":true,"Pass":"12341234","Port":"443","Remark":"test1","User":"u4317573925"}],"Controls":{"Proxy":false,"SSH":false,"SNI":false},"Prevent Wifi":false,"SSH Index":0,"Proxy Index":-1,"Expire":"30\/9\/2026","Note":"test encrypt","Version Android":635,"Prevent Root":false}
