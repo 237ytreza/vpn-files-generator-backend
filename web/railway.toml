@@ -1,6 +1,6 @@
 [build]
 builder = "NIXPACKS"
-buildCommand = "npm install --no-audit --no-fund && npm run build"
+buildCommand = "rm -rf node_modules && npm install --no-audit --no-fund --include=optional && npm run build"
 
 [deploy]
 startCommand = "npx serve -s dist -l $PORT"
