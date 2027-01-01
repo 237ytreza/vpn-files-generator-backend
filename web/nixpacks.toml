@@ -1,8 +1,8 @@
 [phases.setup]
-nixPkgs = ["nodejs_22", "npm-9_x"]
+nixPkgs = ["nodejs_24", "npm-9_x"]
 
 [phases.install]
-cmds = ["npm install --no-audit --no-fund"]
+cmds = ["npm install --no-audit --no-fund --include=optional"]
 
 [phases.build]
 cmds = ["npm run build"]
