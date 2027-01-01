@@ -15,9 +15,10 @@ Source bot intégrée dans `bot/` (modules + docs). Fonctionnalités bot et stat
 | Broadcast admin Telegram | Bot uniquement |
 | Collecte Orange / renew workflows GitHub | Bot / CI uniquement |
 
-## Migration
+## Migration :
 - `backend/sql/002_orange2_tables.sql`
 - `backend/sql/diamonds.sql`
 
 ## Note codecs
+t
 Les scripts protégés du bot (`http injector final/`, `npv tunnel final/`, `orange2 final/`) restent la source de vérité pour le chiffrement. L’API expose le catalogue et Orange2 (pool + réservation) ; la production binaire complète pour EHI/NPVT/Orange2 fichier se fait avec le runtime bot ou en branchant ces codecs côté serveur.
